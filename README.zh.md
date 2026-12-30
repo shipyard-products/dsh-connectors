@@ -8,7 +8,9 @@ Connect remote MCP and cloud services from a credential-backed XWorkmate setting
 
 ## 插件展示
 
-**NEED_SCREENSHOT** — 请使用合成数据拍摄 1–3 张真实 XWorkmate UI 截图。使用浅色主题、16:9 或 16:10 画幅，并清除密钥、Token、Cookie、内网地址和个人标识。详见[截图清单](docs/screenshots/README.md)。
+![连接器目录](./docs/screenshots/overview.png)
+
+XWorkmate.app 内置运行时 · Desktop · 隔离演示环境
 
 ## 插件特性
 

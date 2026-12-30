@@ -8,7 +8,9 @@ Connect remote MCP and cloud services from a credential-backed XWorkmate setting
 
 ## Showcase
 
-**NEED_SCREENSHOT** — capture 1–3 real XWorkmate UI screenshots using synthetic data. Use a light theme, 16:9 or 16:10 framing, and remove keys, tokens, cookies, private addresses and personal identifiers. See [the capture checklist](docs/screenshots/README.md).
+![Connector catalog](./docs/screenshots/overview.png)
+
+XWorkmate.app runtime · Desktop · isolated demo profile
 
 ## Features
 

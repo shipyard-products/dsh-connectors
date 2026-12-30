@@ -1,6 +1,6 @@
 {
   "name": "@ai-workspace-lab/dsh-connectors",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Remote MCP & Cloud/DevOps Connectors plugin for DeepSeek Harness (dsh), with a Settings Connectors page, OAuth/Token auth, and DSH Credential Store integration.",
   "license": "Apache-2.0 AND LicenseRef-MITNC-1.0",
   "type": "module",
@@ -28,7 +28,8 @@
     "NOTICE",
     "docs/screenshots",
     "docs/dshmarket-entry.json",
-    "LICENSE-MITNC-1.0"
+    "LICENSE-MITNC-1.0",
+    "docs/screenshots/overview.png"
   ],
   "publishConfig": {
     "access": "public"
