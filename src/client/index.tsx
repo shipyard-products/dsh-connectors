@@ -1,3 +1,4 @@
+import { createElement, useSyncExternalStore, type ReactElement } from 'react'
 import type { Context } from '@deepseek-ai/cordis'
 import type {} from '@deepseek-ai/dsh-client-locale/client'
 import type {} from '@deepseek-ai/dsh-client-ui-renderer/client'
@@ -33,11 +34,20 @@ export function apply(ctx: Context): void {
   const t = ctx.locale.bind(NS)
   const slots = ctx.slots as unknown as LooseSlots
 
+  const LocalizedConnectorsSettingsPage = (): ReactElement => {
+    useSyncExternalStore(
+      (listener) => ctx.locale.subscribe(listener),
+      () => ctx.locale.getSnapshot().active,
+      () => ctx.locale.getSnapshot().active,
+    )
+    return createElement(ConnectorsSettingsPage, { t })
+  }
+
   ctx.slots.inject('settings.section', () => slots.register({
     name: 'settings.section',
     id: 'connectors',
     order: 25,
     label: () => t('nav'),
     locale: NS,
-  }, ConnectorsSettingsPage))
+  }, LocalizedConnectorsSettingsPage))
 }
