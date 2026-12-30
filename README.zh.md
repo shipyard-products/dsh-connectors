@@ -51,4 +51,4 @@ dsh plugin add @ai-workspace-lab/dsh-connectors
 
 ## 关于 XWorkmate
 
-本插件是面向 DSH 0.4.0-rc.1 的可选 XWorkmate v1.2.7 扩展。本项目原创作品采用 Apache-2.0 AND LicenseRef-MITNC-1.0；MITNC 附加条款限制 Anthropic 及其定义的关联用途，因此组合许可属于带来源可见限制的许可，不应描述为 OSI 认可的开源许可。第三方组件继续适用各自的许可与声明。参见 [XWorkmate 官网](https://xworktech.com/products/xworkmate/)。
+本插件是面向 DSH 0.4.0-rc.1 的可选 XWorkmate v1.2.7 扩展。本项目原创作品采用 Apache-2.0 AND LicenseRef-MITNC-1.0；MITNC 附加条款限制 Anthropic 及其定义的关联用途，因此组合许可属于带来源可见限制的许可，不应描述为 OSI 认可的开源许可。第三方组件继续适用各自的许可与声明。插件面向 XWorkmate Desktop 与 Cloud-Web；Cloud-Web 需要具备上文所述的宿主路由支持。本插件不依赖 Anthropic SDK 或模型。参见 [XWorkmate 官网](https://xworktech.com/products/xworkmate/)。
